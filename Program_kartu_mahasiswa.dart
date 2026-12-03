@@ -19,21 +19,21 @@ void main(){
   print('========================================================================');
   print('                        Kartu Mahasiswa                                 ');  
   print('========================================================================');
-  print('|nama Lengkap     :  $nama_lengkap|                                    |');
-  print('|nama Panggilan   :  $nama                                             |');
-  print('|umur             :  $umur                                             |');
-  print('|Tinggi Badan     :  $tinggi                                           |');
-  print('|Nomor Telepon    :  $telepon                                          |');
-  print('|Nomor Npm        :  $npm                                              |');
-  print('|Fakultas         :  $fakultas                                         |');
-  print('|Prodi            :  $prodi                                            |');
-  print('|Kelas            :  $kelas                                            |');
-  print('|Asal Sekolah     :  $asal_sekolah                                     |');
-  print('|Kelas Pilihan    :  $Kelas_pilihan                                    |');
-  print('|Dosen Pembimbing :  $dosen_pembimbing                                 |');
-  print('|Pj Mata Kuliah   :  $Pj_mata_kuliah                                   |');
-  print('|Semester         :  $semester                                         |');
-  print('|Nama Kampus      :  $nama_kampus                                      |');
+  print('          [o]nama Lengkap     :  $nama_lengkap                         |');
+  print('          [o]nama Panggilan   :  $nama                                 |');
+  print('          [o]umur             :  $umur                                 |');
+  print('          [o]Tinggi Badan     :  $tinggi                               |');
+  print('          [o]Nomor Telepon    :  $telepon                              |');
+  print('          [o]Nomor Npm        :  $npm                                  |');
+  print('          [o]Fakultas         :  $fakultas                             |');
+  print('          [o]Prodi            :  $prodi                                |');
+  print('          [o]Kelas            :  $kelas                                |');
+  print('          [o]Asal Sekolah     :  $asal_sekolah                         |');
+  print('          [o]Kelas Pilihan    :  $Kelas_pilihan                        |');
+  print('          [o]Dosen Pembimbing :  $dosen_pembimbing                     |');
+  print('          [o]Pj Mata Kuliah   :  $Pj_mata_kuliah                       |');
+  print('          [o]Semester         :  $semester                             |');
+  print('          [o]Nama Kampus      :  $nama_kampus                          |');
   print('========================================================================');
   
   
